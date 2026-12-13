@@ -50,23 +50,6 @@
 | AI Developer (Remote Tasker) | DeepMind | Model testing for accuracy, safety and ethics | Sep 2023 – Oct 2023 |
 | Java Developer Intern | Fawry | Java, Spring Boot, design patterns, JUnit, Angular, PostgreSQL | Jan 2023 – Jul 2023 |
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" alt="" /> Featured Projects
-
-<p align="center">
-  <a href="https://github.com/Mohamed-abdelfadel/graduation_project_backend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed-abdelfadel&repo=graduation_project_backend&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="graduation_project_backend" />
-  </a>
-  <a href="https://github.com/Mohamed-abdelfadel/problem-solving">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed-abdelfadel&repo=problem-solving&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="problem-solving" />
-  </a>
-  <a href="https://github.com/Mohamed-abdelfadel/task-maker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed-abdelfadel&repo=task-maker&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="task-maker" />
-  </a>
-  <a href="https://github.com/Mohamed-abdelfadel/center-manger">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed-abdelfadel&repo=center-manger&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="center-manger" />
-  </a>
-</p>
-
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="32" alt="" /> GitHub Stats
 
 <p align="center">
