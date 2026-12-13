@@ -61,4 +61,12 @@
   <img src="https://streak-stats.demolab.com/?user=Mohamed-abdelfadel&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-abdelfadel/Mohamed-abdelfadel/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed-abdelfadel/Mohamed-abdelfadel/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/Mohamed-abdelfadel/Mohamed-abdelfadel/output/snake-dark.svg" width="100%" alt="Contribution snake animation" />
+  </picture>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" alt="" />
