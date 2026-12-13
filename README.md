@@ -19,8 +19,12 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" alt="" /> About Me
 
 - Full Stack Developer at [**ConvertedIn**](https://github.com/convertedin), building large-scale e-commerce and marketing platforms
-- Laravel and Vue apps, REST APIs and third-party integrations
-- AI-first workflow with Claude Code and Codex
+- Build reusable Laravel Blade components, custom e-commerce flows and pixel integrations for tracking and analytics
+- Improved the usability and performance of the main admin pages
+- Previously built REST APIs and Asana and Google Sheets integrations at Gorgov, and trained in Java and Spring Boot at Fawry
+- Side projects: **FitPulse**, a coaching platform with real-time chat on Laravel Reverb, and **ClassPulse**, a management system for learning centers
+- AI-first workflow with Claude Code and Codex, plus my own Claude Code skills that fix GitHub issues end to end, plan features and keep project docs in sync
+- B.Sc. in Computer Science & Software Engineering, based in Egypt
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="32" alt="" /> Tech Stack
 
