@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=42B883&center=true&vCenter=true&width=660&lines=Full-Stack+Developer+%40+ConvertedIn;Laravel+13+%C2%B7+PHP+%C2%B7+Inertia+%C2%B7+Reverb;Vue+3.5+%C2%B7+TypeScript+%C2%B7+Pinia+%C2%B7+Tailwind+4;Java+%C2%B7+Spring+Boot+%C2%B7+RabbitMQ;MySQL+%C2%B7+PostgreSQL;Integrations%3A+Asana+%C2%B7+Google+Sheets+%C2%B7+Pixels;AI-assisted%3A+Claude+Code+%C2%B7+Cursor;From+empty+repo+to+production+%F0%9F%9A%80" alt="What I build with" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=42B883&center=true&vCenter=true&width=660&lines=Full-Stack+Developer+%40+ConvertedIn;Laravel+13+%C2%B7+PHP+%C2%B7+Inertia+%C2%B7+Reverb;Vue+3.5+%C2%B7+TypeScript+%C2%B7+Pinia+%C2%B7+Tailwind+4;Java+%C2%B7+Spring+Boot+%C2%B7+RabbitMQ;MySQL+%C2%B7+PostgreSQL;Integrations%3A+Asana+%C2%B7+Google+Sheets+%C2%B7+Pixels;AI-powered+dev%3A+Claude+Code+%C2%B7+Cursor+%C2%B7+MCP;Building+AI+tools+that+fix+real+issues+%F0%9F%A4%96;From+empty+repo+to+production+%F0%9F%9A%80" alt="What I build with" />
 </p>
 
 <p align="center">
@@ -26,6 +26,8 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Junie-000000?style=for-the-badge&logo=jetbrains&logoColor=white" alt="JetBrains Junie" />
+  <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
 </p>
 
 <p align="center">
@@ -40,7 +42,7 @@
 <p align="center">
 🚀 <b>Full-Stack Developer</b> shipping Laravel + Vue products, from database schema to polished UI<br>
 🔌 Integrations Builder | 🧩 Reusable Components Fan | ⚡ Performance Hunter<br>
-💡 Clean & Maintainable Code | 💚 Always Learning
+🤖 AI-Powered Workflow | 💡 Clean & Maintainable Code | 💚 Always Learning
 </p>
 
 ---
@@ -53,9 +55,9 @@ I'm **Mohamed Yasser**, a full-stack software engineer living in **Egypt** 🇪�
 
 💼 Today I'm a **Full-Stack Developer at [ConvertedIn](https://github.com/convertedin)**, where I work on large-scale e-commerce and marketing platforms: reusable Blade components, custom e-commerce and pixel tracking, and faster admin pages.
 
-🏗️ Outside work I build complete products on my own, like [**FitPulse**](https://github.com/Mohamed-abdelfadel/fit-pulse), a coaching platform with real-time chat on Laravel Reverb.
+🏗️ Outside work I build complete products on my own, like **FitPulse**, a coaching platform with real-time chat on Laravel Reverb.
 
-🤖 I work **AI-assisted**, with Claude Code and Cursor in my daily workflow and AGENTS.md files in my repos.
+🤖 I work **AI-first**. Claude Code, Cursor and Junie are in my daily workflow, and I build my own AI tools that fix issues, plan features and keep project docs up to date.
 
 ### ✨ What I do best
 
@@ -65,6 +67,27 @@ I'm **Mohamed Yasser**, a full-stack software engineer living in **Egypt** 🇪�
 - 🐘 **Data:** MySQL and PostgreSQL schema design, query tuning and database administration.
 - ⚡ **Performance:** profiling and speeding up heavy admin pages on production systems.
 - 🚀 **Shipping:** Git, GitHub Actions CI with lint and test workflows, and code that is easy for the next developer to read.
+
+### 🤖 AI-Powered Development
+
+I don't build AI models. I use AI to ship faster and fix real problems, and I build my own tools so AI-written code meets the same bar as mine.
+
+**Tools I built for my own workflow** (custom Claude Code skills):
+
+| Tool | What it does |
+| --- | --- |
+| **`/fix-issue`** | Takes one GitHub issue from the queue and fixes it end to end: re-checks the bug against production, fixes the root cause in its own git worktree, writes a failing test first, opens the PR with the right reviewer and moves the triage board forward. |
+| **`/plan-board`** | Turns a feature request or spec into one living plan page: open questions with answer buttons, the build plan, to-dos, manual test steps, deploy checks and a log. Every fact is cited to code, docs or data, never guessed. |
+| **`/project-sync`** | Keeps the files AI reads about a codebase (`CLAUDE.md`, `AGENTS.md`, rules, docs, changelogs) in line with the code. Reads merged PRs and commits since the last run and reports what is stale, dead or missing. |
+
+**How I work with AI every day:**
+
+- 🧠 **Context engineering:** `AGENTS.md` and rule files in my repos, so agents follow the project's architecture instead of guessing.
+- 🕸️ **Impact analysis:** a GitNexus code index in FitPulse to find callers and affected flows before changing code.
+- 📚 **Code-derived docs:** a handbook that is the single source of truth for business rules, updated in the same change as the code.
+- 🔌 **MCP servers:** connecting agents to GitHub, error tracking and project tools so they work with real data.
+- 🧪 **Guardrails:** tests first, pre-commit hooks and CI on AI-written code, with every change reviewed before it merges.
+- 🛠 **Tools:** Claude Code, Cursor, JetBrains Junie and Laravel Boost.
 
 ### 💼 Experience
 
@@ -79,8 +102,8 @@ I'm **Mohamed Yasser**, a full-stack software engineer living in **Egypt** 🇪�
 
 | Project | What it does |
 | --- | --- |
-| [**FitPulse**](https://github.com/Mohamed-abdelfadel/fit-pulse) | Fitness platform that connects clients and coaches: real-time chat, file management and scheduling. Laravel 13, Vue 3.5, Pinia, Tailwind 4, DaisyUI, Laravel Reverb. |
-| [**ClassPulse**](https://github.com/Mohamed-abdelfadel/class-pulse) | All-in-one management system for learning centers: courses, teachers, students, timetables and reports. Laravel 12, Inertia.js, Vue 3, TypeScript. |
+| **FitPulse** 🔒 Private | Fitness platform that connects clients and coaches: real-time chat, file management and scheduling. Laravel 13, Vue 3.5, Pinia, Tailwind 4, DaisyUI, Laravel Reverb. |
+| **ClassPulse** 🔒 Private | All-in-one management system for learning centers: courses, teachers, students, timetables and reports. Laravel 12, Inertia.js, Vue 3, TypeScript. |
 | [**Task Maker**](https://github.com/Mohamed-abdelfadel/task-maker) | Company dashboard that tracks employees, customers, tasks and finances. Laravel. |
 | [**G-Score**](https://github.com/Mohamed-abdelfadel/graduation_project_backend) | Graduation project: REST API for managing online e-sports tournaments, teams and players. Laravel. |
 | [**Solid Wears**](https://github.com/Mohamed-abdelfadel/solid_wears) | Clothing store manager that tracks income and spending. Laravel full stack. |
@@ -101,7 +124,7 @@ I'm **Mohamed Yasser**, a full-stack software engineer living in **Egypt** 🇪�
 | 🐘 **Data** | `MySQL` `PostgreSQL` `Schema design` `Query optimization` | `Database administration` |
 | 🔌 **Integrations** | `Tracking pixels` `Custom e-commerce` | `Asana` `Google Sheets` `Time-tracking apps` |
 | 🧪 **Testing & quality** | `PHPUnit` `Laravel Pint` `GitHub Actions (lint & tests)` | `JUnit` `Mockito` |
-| 🤖 **AI** | `Claude Code` `Cursor` `AGENTS.md` | `AI model testing (DeepMind)` |
+| 🤖 **AI** | `Claude Code` `Cursor` `JetBrains Junie` `MCP servers` `Custom Claude skills` `AGENTS.md / CLAUDE.md` `Laravel Boost` | `GitNexus code index` `AI model testing (DeepMind)` |
 | 🧠 **Foundations** | `OOP` `Design patterns` `System design` `Git` | `Problem solving (LeetCode, Codeforces)` |
 
 ### 📊 GitHub Stats
