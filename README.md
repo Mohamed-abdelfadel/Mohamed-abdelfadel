@@ -42,7 +42,7 @@
 </p>
 <p align="center">
   <b>AI Tools</b><br/><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,codex,cursor&theme=dark" alt="Claude, Codex, Cursor" />
+  <img src="./assets/ai-tools.svg" alt="Claude, Codex, Cursor" />
 </p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="32" alt="" /> Experience
