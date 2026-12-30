@@ -57,8 +57,8 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="32" alt="" /> GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mohamed-abdelfadel&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-abdelfadel&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+  <img height="170" src="https://raw.githubusercontent.com/Mohamed-abdelfadel/Mohamed-abdelfadel/output/stats.svg" alt="GitHub stats" />
+  <img height="170" src="https://raw.githubusercontent.com/Mohamed-abdelfadel/Mohamed-abdelfadel/output/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
